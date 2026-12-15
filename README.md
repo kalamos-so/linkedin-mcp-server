@@ -1,4 +1,13 @@
+<p align="center"><a href="https://kalamos.so/linkedin-mcp"><img src=".github/cover.png" alt="Kalamos: a LinkedIn MCP server for Claude, ChatGPT, Claude Code and Cursor that writes posts in your own voice and waits for your yes" width="100%"></a></p>
+
 # LinkedIn MCP Server and Claude Skills
+
+[![Claude](https://img.shields.io/badge/Claude-connector-141413?style=flat-square)](#claude-web-desktop-mobile-the-linkedin-connector-for-claude)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-141413?style=flat-square)](#claude-code)
+[![ChatGPT](https://img.shields.io/badge/ChatGPT-connector-141413?style=flat-square)](#chatgpt)
+[![Cursor and Codex](https://img.shields.io/badge/Cursor_%C2%B7_Codex-MCP-141413?style=flat-square)](#cursor-codex-and-other-mcp-clients)
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-so.kalamos%2Flinkedin-10756a?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=so.kalamos)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-10756a?style=flat-square)](LICENSE)
 
 A LinkedIn MCP server for Claude, ChatGPT, Cursor and Codex, with six agent skills that write LinkedIn posts, comments and replies **in your own voice**, from **your own stories**. Nothing is posted to LinkedIn until you approve the exact text.
 
