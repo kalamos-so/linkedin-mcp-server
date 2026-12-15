@@ -103,7 +103,11 @@ For each comment they want sent, call `send_engagement` with its `engagement_id`
 
 ### 6. Did anyone reply?
 
-When they ask whether their comments got answers, call `thread_sweep` once (it costs a read per thread, so not on every turn) and report which authors replied and what to do next for each. `thread_rollup` gives the week's summary.
+When they ask whether their comments got answers, call `thread_sweep` once (it costs a read per thread, so not on every turn) and report which authors replied and what to do next for each. For the week's summary, call `thread_sweep` with `weekly_totals: true`: it makes no new reads.
+
+### 7. Clearing drafts
+
+When they want a drafted comment gone, call `delete_engagement` with its `engagement_id` and `confirm=false`, show what it returns, and delete with `confirm=true` after their yes. Only unsent drafts can be deleted.
 
 ## What Kalamos won't do
 

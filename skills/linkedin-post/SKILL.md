@@ -104,11 +104,15 @@ No commentary on how good it is. For the decision lines, in this order of import
 
 Every change goes through `update_post` with the full new text, then show the new version. A change that adds a fact needs the fact from them.
 
-### 7. Image, only when it helps
+### 7. Throwing a draft away
+
+When they don't want a draft, call `delete_post` with its `post_id` and `confirm=false`, show the post it returns, and delete with `confirm=true` only after their yes. It works on drafts; a scheduled post is unscheduled first with `unschedule_post`, and a published post can't be deleted from here.
+
+### 8. Image, only when it helps
 
 Offer one image when the post has something to show: a number, a before and after, a list, one strong line. Read `kalamos/cards.md` with `read_reference` first, then call `render_card`. Anything with words or numbers on it is a card; `generate_image` is only for a scene with no words. Show the image and get a yes before attaching it with `update_post`.
 
-### 8. Publish or schedule
+### 9. Publish or schedule
 
 Only when they ask. Call `linkedin_status` first. If LinkedIn isn't connected, say once: "Connect LinkedIn in Kalamos to publish from here. The draft is saved." Otherwise call `schedule_post` or `publish_post` with `confirm=false`, show the preview it returns, and wait. On yes, call again with `confirm=true` and report when it goes out.
 

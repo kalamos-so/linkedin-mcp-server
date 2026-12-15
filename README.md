@@ -43,7 +43,7 @@ Claude: Here is exactly what will go out, and when. Confirm?
 
 MCP (Model Context Protocol) is the open standard that lets an AI assistant use another product's tools. A LinkedIn MCP server gives an assistant such as Claude or ChatGPT tools for LinkedIn, so you can ask for a post, a comment or a reply in the chat and have it drafted, saved and, with your approval, published.
 
-This one is a writing desk. It has 57 tools for drafting, checking, planning and reviewing, and 4 of them can send something to LinkedIn. Each of those 4 shows you the exact text and waits for your yes.
+This one is a writing desk. It has about 50 tools for drafting, checking, planning and reviewing (a few more if you run a team), and 4 of them can reach LinkedIn. Publishing, scheduling and sending a comment each show you the exact text and wait for your yes. The fourth pulls a scheduled post back.
 
 ## What you can ask for
 

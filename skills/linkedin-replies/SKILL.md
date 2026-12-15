@@ -93,6 +93,8 @@ Then list any that need the user's own answer.
 
 Call `send_engagement` with each `engagement_id` and `confirm=false` for the ones they want, show the previews, and send with `confirm=true` after their yes. They can approve in bulk ("send all but the second"). Anything not approved stays a draft in Kalamos.
 
+A drafted reply they don't want is removed with `delete_engagement`: `confirm=false` to show it, `confirm=true` after their yes.
+
 ## Things to hold back from
 
 - Don't reply to every comment. "Thanks!" to twenty people makes the thread worse.
