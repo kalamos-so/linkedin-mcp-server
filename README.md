@@ -29,7 +29,7 @@ You need a Kalamos account: https://kalamos.so
 **Claude Code** (installs the skills and connects the server):
 
 ```
-/plugin marketplace add REPO_OWNER/kalamos-linkedin-skills
+/plugin marketplace add kalamos-so/kalamos-linkedin-skills
 /plugin install kalamos-linkedin@kalamos
 ```
 
@@ -37,7 +37,7 @@ Then run `/mcp` and sign in to Kalamos.
 
 **Any other agent:**
 
-1. Add the skills: `npx skills add REPO_OWNER/kalamos-linkedin-skills`
+1. Add the skills: `npx skills add kalamos-so/kalamos-linkedin-skills`
 2. Connect the MCP server at `https://mcp.kalamos.so` (Streamable HTTP, sign-in with OAuth on first use).
 
 | Client | How to connect the server |
