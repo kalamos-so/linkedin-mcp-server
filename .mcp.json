@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kalamos": {
+      "type": "http",
+      "url": "https://mcp.kalamos.so"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "kalamos",
+  "owner": {
+    "name": "Kalamos",
+    "url": "https://kalamos.so"
+  },
+  "metadata": {
+    "description": "LinkedIn skills for the Kalamos MCP server.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "kalamos-linkedin",
+      "source": "./",
+      "description": "Write LinkedIn posts, comments and replies in your own voice through Kalamos. Nothing is sent without your yes.",
+      "category": "marketing"
+    }
+  ]
+}

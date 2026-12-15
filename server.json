@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "so.kalamos/linkedin",
+  "title": "Kalamos: LinkedIn posts in your own voice",
+  "description": "Write LinkedIn posts and comments that sound like you, from your own stories. You approve each one.",
+  "version": "2.0.0",
+  "websiteUrl": "https://kalamos.so/linkedin-mcp",
+  "icons": [
+    {
+      "src": "https://mcp.kalamos.so/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://mcp.kalamos.so/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.kalamos.so"
+    }
+  ]
+}

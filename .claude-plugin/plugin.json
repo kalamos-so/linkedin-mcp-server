@@ -1,0 +1,23 @@
+{
+  "name": "kalamos-linkedin",
+  "displayName": "Kalamos: LinkedIn in your own voice",
+  "version": "0.1.0",
+  "description": "Six skills that write LinkedIn posts, comments and replies in your own voice through the Kalamos MCP server, and plan and review your week. Nothing is sent without your yes.",
+  "author": {
+    "name": "Kalamos",
+    "url": "https://kalamos.so"
+  },
+  "homepage": "https://kalamos.so/linkedin-mcp",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "linkedin-mcp",
+    "linkedin-posts",
+    "mcp",
+    "kalamos",
+    "claude-code",
+    "cursor",
+    "codex",
+    "personal-brand"
+  ]
+}
