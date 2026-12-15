@@ -26,5 +26,9 @@
       "type": "streamable-http",
       "url": "https://mcp.kalamos.so"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/kalamos-so/linkedin-mcp-server",
+    "source": "github"
+  }
 }

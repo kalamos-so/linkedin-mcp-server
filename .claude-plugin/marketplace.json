@@ -5,14 +5,14 @@
     "url": "https://kalamos.so"
   },
   "metadata": {
-    "description": "LinkedIn skills for the Kalamos MCP server.",
+    "description": "LinkedIn MCP server and agent skills from Kalamos.",
     "version": "0.1.0"
   },
   "plugins": [
     {
       "name": "kalamos-linkedin",
       "source": "./",
-      "description": "Write LinkedIn posts, comments and replies in your own voice through Kalamos. Nothing is sent without your yes.",
+      "description": "LinkedIn MCP server and six skills: write LinkedIn posts, comments and replies in your own voice through Kalamos. Nothing is posted without your approval.",
       "category": "marketing"
     }
   ]

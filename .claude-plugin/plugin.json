@@ -1,8 +1,8 @@
 {
   "name": "kalamos-linkedin",
-  "displayName": "Kalamos: LinkedIn in your own voice",
+  "displayName": "Kalamos: LinkedIn MCP server and skills",
   "version": "0.1.0",
-  "description": "Six skills that write LinkedIn posts, comments and replies in your own voice through the Kalamos MCP server, and plan and review your week. Nothing is sent without your yes.",
+  "description": "LinkedIn MCP server and six agent skills for Claude, ChatGPT, Cursor and Codex. Write LinkedIn posts, comments and replies in your own voice. Nothing is posted without your approval.",
   "author": {
     "name": "Kalamos",
     "url": "https://kalamos.so"
@@ -12,13 +12,19 @@
   "keywords": [
     "linkedin",
     "linkedin-mcp",
-    "linkedin-posts",
+    "linkedin-mcp-server",
     "mcp",
-    "kalamos",
+    "mcp-server",
+    "claude-skills",
+    "agent-skills",
     "claude-code",
+    "claude-connector",
+    "chatgpt",
     "cursor",
     "codex",
-    "personal-brand"
+    "linkedin-posts",
+    "personal-branding",
+    "kalamos"
   ],
-  "repository": "https://github.com/kalamos-so/kalamos-linkedin-skills"
+  "repository": "https://github.com/kalamos-so/linkedin-mcp-server"
 }
