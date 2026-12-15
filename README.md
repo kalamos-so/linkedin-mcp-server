@@ -16,7 +16,7 @@ You:    the second
 Claude: [the post, in your voice]
         Saved to your Kalamos drafts.
         Opening: leads with the exact number before anything else.
-        Built on: your story "SEO took eight months".
+        Built on: your story about the first enterprise deal.
 You:    schedule it for tomorrow 9am
 Claude: Here is exactly what will go out, and when. Confirm?
 ```

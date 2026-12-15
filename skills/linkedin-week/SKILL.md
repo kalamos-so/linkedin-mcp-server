@@ -66,13 +66,13 @@ A plan is optional. Nobody has to plan to use Kalamos. Make one when they ask.
 Call together: `get_voice_profile`, `get_story_bank`, `list_posts`, and `get_plan` with `week_of` set to today.
 
 - `list_posts` shows what already went out or is scheduled this week. A plan for "three days" counts from what is left of the week; say what you assumed. Days already posted stay out of the plan's `days`; mention them in `notes`.
-- It also shows which stories they have used, by topic and text. It carries no story ids, so when you can't tell whether a story was used, say so instead of guessing.
+- It also hints at which stories they have used, by each post's topic line. It carries no story ids and no text, so when you can't tell whether a story was used, say so instead of guessing.
 - Unpublished drafts are the cheapest plan days. If they have drafts sitting there, offer those first.
 - If `get_plan` returns a plan whose `week_of` is this week, they already have one: show it and ask what to change. A plan from another week is history, not this week's plan.
 
 ### 2. Ask only what you can't read
 
-How many days they want to post, and anything happening this week (a launch, an event, travel). Plan times are local clock times. `list_posts` gives times in UTC and nothing tells you their time zone, so take times from an earlier plan if `get_plan` returned one, and otherwise ask once what time they like to post. If the loaded skill wants more inputs than that (theme, plan type, pillar mix), choose sensible defaults and say what you chose; don't run an interview. `plan_type` is `general` unless they ask for a founder plan.
+How many days they want to post, and anything happening this week (a launch, an event, travel). Plan times are local clock times. `list_posts` gives times in UTC and nothing tells you their time zone, so use the time they gave you if they gave one, else the times in an earlier plan if `get_plan` returned one, else ask once what time they like to post. If the loaded skill wants more inputs than that (theme, plan type, pillar mix), choose sensible defaults and say what you chose; don't run an interview. `plan_type` is `general` unless they ask for a founder plan.
 
 ### 3. Build the week
 
@@ -89,6 +89,8 @@ Call `save_plan` with the week inside a `plan` object. The fields that trip peop
 - Each day's `topic` is one of their Voice Profile topics copied exactly, or `"off"`.
 - Each day's `formula` is code and name, for example `F4 Time-Anchor Confession`.
 - `pillar_mix` is required: the planner's content categories for the days you planned (the loaded skill names them), each with a `share` in percent, adding up to 100.
+- Each day also has its own `pillar`: one of the same category names you used in `pillar_mix`.
+- A person in `comment_targets` carries what the search returned for them: `who`, `profile_url`, `headline`, and `last_post` with its `url`.
 - `comment_count_target` is how many comments to aim for that day. Use 3 unless they ask for more; the loaded skill's higher numbers are for people who do this full time.
 
 `save_plan` returns the rendered plan and rule checks. Fix every `fix` finding and save again with the same `plan_id`.

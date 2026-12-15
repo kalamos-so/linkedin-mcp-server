@@ -56,16 +56,18 @@ Something they tell you here that isn't in the Story Bank is worth keeping. Afte
 
 Decide what the post is for: `comments`, `reposts`, `likes` or `saves`. If they didn't say, pick from the material (a contested opinion earns comments, a how-to earns saves) and tell them in the final summary.
 
-Call `suggest_formulas` with that `goal` and two or three openings from the formulas file that fit this material, each with a one-line `fit`, then wait for their pick. Describe every opening by what it does ("Lead with an exact money figure"). The codes (F7) and formula names are internal; never show them. Skip this step when they already said how to open, or told you to write it without asking ("write it", "just draft it", "you pick"), and choose the best fit yourself. When no formula fits well, take the closest one and write to its structure; a plain announcement or a short update needs none, and is saved with `no_formula`.
+Call `suggest_formulas` with that `goal` and two or three openings from the formulas file that fit this material, each with a one-line `fit`, then wait for their pick. Describe every opening by what it does ("Lead with an exact money figure"). The codes (F7) and formula names are internal; never show them. Skip this step when they already said how to open, or told you to write it without asking ("write it", "just draft it", "you pick"), and choose the best fit yourself. When no formula fits well, take the closest one and write to its structure; a plain announcement or a short update needs none, and is saved with `no_formula`. An announcement that also argues a point is a post with a point: give it a formula.
 
 ### 4. Write, then check
 
-Write the post to the chosen formula's structure, in their voice. Two things the checks enforce, so save yourself a round:
+Write the post to the chosen formula's structure, in their voice. `save_draft` checks the post against its formula from the first line to the last, and refuses one that only borrows the opening. So choose the formula before you write, and write to its beats in order, in their words. If following a formula would force a line they would never write, pick a different formula, or for a post that honestly fits none, save with `no_formula` and the reason.
+
+Two more things the checks enforce, so save yourself a round:
 
 - **End on their point, not on a question to the reader.** The audit blocks a closing question even where the loaded skill recommends one.
 - **Short is fine.** If the facts make a 600-character post, write a 600-character post. Padding a thin story with general reasoning to reach a length target reads as filler.
 
-Run `humanizer_audit` on the text with `kind` `post`. Fix every `block` finding and every `voice_gaps` item and run it again until both are clear. For other findings, fix them unless one of these is true: the fix would remove one of their own habits (lowercase, emoji, casual spelling); the finding is plainly wrong for this text; or it asks for something the facts don't hold, such as more length or a number they don't have. Leave those and move on. An AI tell is never a habit.
+Run `humanizer_audit` on the text with `kind` `post`. Fix every `block` finding and every `voice_gaps` item and run it again until both are clear. An audit that passes with only lesser findings is a pass. For those lesser findings, fix them unless one of these is true: the fix would remove one of their own habits (lowercase, emoji, casual spelling); the finding is plainly wrong for this text; or it asks for something the facts don't hold, such as more length or a number they don't have. Leave those and move on. An AI tell is never a habit.
 
 The loaded skill has optional modes and extra steps (founder angles, its own approval card). Use them only if the user asks for them.
 
@@ -81,7 +83,7 @@ Asking for a post is asking for a draft, and a draft publishes nothing, so save 
 - `story_ids`: the ids of the Story Bank stories it is built on, as `get_story_bank` shows them. Leave it out when the material came from this conversation.
 - `first_comment`: any link. Links never go in the post itself.
 
-The `pillar` is one of their topics from the Voice Profile, copied exactly as it is written there, or `"off"` for news, an announcement or a one-off. When the profile gives the topics on one line, each part between semicolons is one topic. If none fits, use `"off"`. Don't shorten or reword a topic.
+The `pillar` is one of their topics from the Voice Profile, copied exactly as it is written there, or `"off"` for news, an announcement or a one-off. When the profile gives the topics on one line, each part between semicolons is one topic. Kalamos counts only the first three; if the post fits none of those, use `"off"`. Don't shorten or reword a topic. A save that succeeds with a note that the post is off their topics is still saved: pass the note on in one line only if the post was meant to build what they are known for.
 
 If `save_draft` refuses, it says why. Fix exactly that and save again.
 

@@ -53,7 +53,7 @@ Offer two or three angles in one line each and let them choose, unless they alre
 
 ### 4. Write, then check
 
-Decide what the post is for (`comments`, `reposts`, `likes` or `saves`) and choose the opening from the formulas file that fits the angle. Write to its structure, in their voice.
+Decide what the post is for (`comments`, `reposts`, `likes` or `saves`) and choose the opening from the formulas file that fits the angle. Write to its structure, in their voice. `save_draft` checks the post against its formula from the first line to the last, and refuses one that only borrows the opening. So choose the formula before you write, and write to its beats in order, in their words. If following a formula would force a line they would never write, pick a different formula, or for a post that honestly fits none, save with `no_formula` and the reason.
 
 - **End on their point, not on a question to the reader.** The audit blocks a closing question even where the loaded skill recommends one.
 - Keep to the one idea. A long source tempts a long post.
@@ -61,7 +61,7 @@ Decide what the post is for (`comments`, `reposts`, `likes` or `saves`) and choo
 - Quotes stay exact and short. If you can't verify the wording from the text you read, paraphrase and say whose point it is.
 - A statistic from the source carries where it is from.
 
-Run `humanizer_audit` with `kind` `post`. Fix every `block` finding and every `voice_gaps` item and run it again until both are clear.
+Run `humanizer_audit` with `kind` `post`. Fix every `block` finding and every `voice_gaps` item and run it again until both are clear. An audit that passes with only lesser findings is a pass: fix those too unless the fix would break one of their habits, is plainly wrong for this text, or needs a fact they don't have.
 
 ### 5. Save it and show it
 
@@ -73,7 +73,7 @@ Call `save_draft` with:
 - `goal` and `pillar`
 - `first_comment`: the source link. Links never go in the post itself.
 
-The `pillar` is one of their topics from the Voice Profile, copied exactly as it is written there, or `"off"` for news, an announcement or a one-off. When the profile gives the topics on one line, each part between semicolons is one topic. If none fits, use `"off"`. Don't shorten or reword a topic.
+The `pillar` is one of their topics from the Voice Profile, copied exactly as it is written there, or `"off"` for news, an announcement or a one-off. When the profile gives the topics on one line, each part between semicolons is one topic. Kalamos counts only the first three; if the post fits none of those, use `"off"`. Don't shorten or reword a topic. A save that succeeds with a note that the post is off their topics is still saved: pass the note on in one line only if the post was meant to build what they are known for.
 
 If `save_draft` refuses, fix exactly what it names and save again. Then show:
 
